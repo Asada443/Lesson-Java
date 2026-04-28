@@ -1,0 +1,10 @@
+@charset "UTF-8";
+body{ display: flex; }
+.squre{ width: 100px;height:100px; background-color: blue;}
+.circle{ width: 100px;height: 100px; background-color: red; border-radius: 50%;} 
+.triangle{ width: 0px; height: 0px;
+	 border-left: 60px solid transparent; border-right: 60px solid transparent;
+  border-bottom:100px solid green ;}
+  
+  
+  

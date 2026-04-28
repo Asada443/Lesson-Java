@@ -1,0 +1,12 @@
+@charset "UTF-8";
+h2{
+ color:red;
+}
+p{
+ color:blue;
+}
+ 	
+#main{ background-color:yellow;}
+
+div{ border: 1px solid #000; padding: 30px; width: 100px; margin: 10px auto;}
+
